@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Linq-task": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
